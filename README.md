@@ -1,6 +1,8 @@
 # Counting powerful pairs at a fixed nonzero shift
 
-**IulianRobert94**, with **OpenAI Codex** assisting with the proofs, literature search, writing and Lean formalization. Research note dated 30 November 2026.
+**Iulian Robert Andrei**, with **OpenAI Codex** assisting with the proofs, literature search, writing and Lean formalization. Research note dated 30 November 2026.
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 Fix a nonzero integer h. Let Nₕ(X) count positive n≤X for which n+h is positive and every prime divisor of either integer occurs at least twice in that integer. For every ε>0, the argument gives
 
@@ -29,3 +31,5 @@ Write the two integers as \(n=d^3u^2\) and \(n+h=e^3v^2\) with squarefree \(d,e\
 ## Reproduction
 
 Run `lake exe cache get` and `lake build` from this directory with the pinned Lean and mathlib versions. Each formal source prints the axioms used for its principal theorems. `python3 optimize.py` and `python3 RefereeCheck.py` reproduce the numerical optimization by separate methods. [Build output](verification.log)
+
+[Software Heritage snapshot of the earlier public bound](https://archive.softwareheritage.org/swh:1:snp:3c5223060691d8c472bfb67d06400909770a39b5/) · [Publication and priority record](PRIORITY.md) · [Lean build history](https://github.com/IulianRobert94/counting-powerful-pairs/actions/workflows/lean.yml)

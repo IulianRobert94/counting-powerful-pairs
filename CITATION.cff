@@ -2,9 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the version and public commit used."
 title: "Counting powerful pairs at a fixed nonzero shift"
 authors:
-  - name: IulianRobert94
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
     website: "https://github.com/IulianRobert94"
 date-released: 2026-11-30
-type: preprint
+type: software
 repository-code: "https://github.com/IulianRobert94/counting-powerful-pairs"
 abstract: "A bound with exponent 77/320 plus epsilon for the count of powerful pairs at a fixed nonzero shift, using rectangular projection on the critical auxiliary curves, crossed Mordell fibre bounds and the determinant estimates of Plymesser. The accompanying height-box argument gives exponent 47/40 plus epsilon for the variety in Remark 2.12 of Tao. OpenAI Codex assisted with the mathematical arguments, source review and Lean formalization."
