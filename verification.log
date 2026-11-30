@@ -1,11 +1,30 @@
-ℹ [3006/3008] Built FiberCount (1.9s)
-info: FiberCount.lean:86:0: 'PowerfulFiber.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: FiberCount.lean:87:0: 'PowerfulFiber.cube_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: FiberCount.lean:88:0: 'PowerfulFiber.swap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [3007/3008] Built PowerfulCount (3.4s)
+ℹ [3006/3012] Replayed PowerfulCount
 info: PowerfulCount.lean:110:0: 'PowerfulCount.mordell_negative' depends on axioms: [propext]
 info: PowerfulCount.lean:111:0: 'PowerfulCount.mordell_positive' depends on axioms: [propext]
 info: PowerfulCount.lean:112:0: 'PowerfulCount.box_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PowerfulCount.lean:113:0: 'PowerfulCount.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PowerfulCount.lean:114:0: 'PowerfulCount.crossed_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (3008 jobs).
+ℹ [3007/3012] Replayed FiberCount
+info: FiberCount.lean:86:0: 'PowerfulFiber.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberCount.lean:87:0: 'PowerfulFiber.cube_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberCount.lean:88:0: 'PowerfulFiber.swap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3008/3012] Replayed RectangularCount
+info: RectangularCount.lean:110:0: 'RectangularCount.window_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularCount.lean:111:0: 'RectangularCount.box_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularCount.lean:112:0: 'RectangularCount.rectangle_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularCount.lean:113:0: 'RectangularCount.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularCount.lean:114:0: 'RectangularCount.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3009/3012] Replayed Restriction
+info: Restriction.lean:46:0: 'RectangularCount.weight_injective' depends on axioms: [propext, Quot.sound]
+info: Restriction.lean:47:0: 'RectangularCount.coeff_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Restriction.lean:48:0: 'RectangularCount.restriction_degree_at_least_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3010/3012] Replayed TaoHeight
+info: TaoHeight.lean:28:0: 'TaoModelHeight.high_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaoHeight.lean:29:0: 'TaoModelHeight.low_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3011/3012] Built TaoCount (4.3s)
+info: TaoCount.lean:168:0: 'TaoPowerfulCount.rectangular_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaoCount.lean:169:0: 'TaoPowerfulCount.reuss_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaoCount.lean:170:0: 'TaoPowerfulCount.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaoCount.lean:171:0: 'TaoPowerfulCount.tao_little_o' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaoCount.lean:172:0: 'TaoPowerfulCount.count_le_divisor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3012 jobs).

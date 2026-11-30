@@ -1,5 +1,5 @@
 name = "powerful_pairs"
-version = "0.1.0"
+version = "0.2.0"
 defaultTargets = ["Counting"]
 
 [[require]]
@@ -9,4 +9,4 @@ rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[lean_lib]]
 name = "Counting"
-roots = ["PowerfulCount", "FiberCount"]
+roots = ["PowerfulCount", "FiberCount", "RectangularCount", "Restriction", "TaoCount", "TaoHeight"]
