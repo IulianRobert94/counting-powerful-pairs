@@ -2,9 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the version and public commit used."
 title: "Counting consecutive powerful numbers by averaging Mordell fibres"
 authors:
-  - name: IulianRobert94
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
     website: "https://github.com/IulianRobert94"
 date-released: 2026-11-30
-type: preprint
+type: software
 repository-code: "https://github.com/IulianRobert94/counting-powerful-pairs"
 abstract: "A bound with exponent 12127/49920 plus epsilon for the number of powerful pairs at a fixed nonzero shift, using Evertse–Silverman, Davenport–Heilbronn and Plymesser. OpenAI Codex assisted with the mathematical argument, computation, writing, and Lean formalization."

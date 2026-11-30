@@ -1,6 +1,8 @@
 # Counting consecutive powerful numbers by averaging Mordell fibres
 
-**IulianRobert94**, with OpenAI Codex for the mathematical argument, literature search, writing and Lean formalization. Research note dated 30 November 2026.
+**Iulian Robert Andrei**, with OpenAI Codex for the mathematical argument, literature search, writing and Lean formalization. Research note dated 30 November 2026.
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 An integer is powerful if every prime dividing it appears at least twice. Let \(N_h(X)\) count positive integers \(n\le X\) for which \(n+h\) is positive and both integers are powerful. For every fixed integer \(h\ne0\) and every \(\varepsilon>0\), the argument below gives
 
@@ -24,3 +26,5 @@ With the pinned Lean toolchain, run
 lake exe cache get
 lake build
 ```
+
+[Software Heritage snapshot of the proof sources](https://archive.softwareheritage.org/swh:1:snp:3c5223060691d8c472bfb67d06400909770a39b5/) · [Publication and priority record](PRIORITY.md) · [Lean build history](https://github.com/IulianRobert94/counting-powerful-pairs/actions/workflows/lean.yml)
