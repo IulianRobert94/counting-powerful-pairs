@@ -1,0 +1,11 @@
+ℹ [3006/3008] Built FiberCount (1.9s)
+info: FiberCount.lean:86:0: 'PowerfulFiber.box_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberCount.lean:87:0: 'PowerfulFiber.cube_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberCount.lean:88:0: 'PowerfulFiber.swap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3007/3008] Built PowerfulCount (3.4s)
+info: PowerfulCount.lean:110:0: 'PowerfulCount.mordell_negative' depends on axioms: [propext]
+info: PowerfulCount.lean:111:0: 'PowerfulCount.mordell_positive' depends on axioms: [propext]
+info: PowerfulCount.lean:112:0: 'PowerfulCount.box_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PowerfulCount.lean:113:0: 'PowerfulCount.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PowerfulCount.lean:114:0: 'PowerfulCount.crossed_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3008 jobs).
